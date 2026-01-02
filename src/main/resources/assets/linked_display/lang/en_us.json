@@ -1,0 +1,23 @@
+{
+  "itemGroup.linked_display": "Linked Display",
+  "block.linked_display.linked_display": "Linked Display",
+  "item.linked_display.linked_display_block.unlinked": "Shift + Left Click a machine to link this display.",
+  "item.linked_display.linked_display_block.linked": "Linked to (%s, %s, %s) in %s",
+  "message.linked_display.link_success": "Linked display to (%s, %s, %s).",
+  "block.linked_display.linked_display.not_linked": "No machine linked.",
+  "block.linked_display.linked_display.dimension_unloaded": "Linked machine is in an unloaded dimension.",
+  "block.linked_display.linked_display.link_missing": "Linked machine missing or unloaded.",
+  "block.linked_display.linked_display.header": "%s",
+  "block.linked_display.linked_display.location": "at %s %s %s (%s)",
+  "block.linked_display.linked_display.energy": "Energy: %s",
+  "block.linked_display.linked_display.unknown": "Unknown",
+  "block.linked_display.linked_display.items": "Items: %s",
+  "block.linked_display.linked_display.none": "None",
+  "block.linked_display.linked_display.items_header": "Items:",
+  "block.linked_display.linked_display.fluids": "Fluids: %s",
+  "block.linked_display.linked_display.chemicals": "Chemicals: %s",
+  "block.linked_display.linked_display.stress": "Stress: %s",
+  "block.linked_display.linked_display.heat": "Heat: %s",
+  "block.linked_display.linked_display.source": "Source/Mana: %s",
+  "block.linked_display.linked_display.progress": "Progress: %s"
+}

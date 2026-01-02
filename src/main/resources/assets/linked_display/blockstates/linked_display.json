@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "linked_display:block/linked_display", "y": 180 },
+    "facing=south": { "model": "linked_display:block/linked_display" },
+    "facing=west": { "model": "linked_display:block/linked_display", "y": 90 },
+    "facing=east": { "model": "linked_display:block/linked_display", "y": 270 }
+  }
+}
